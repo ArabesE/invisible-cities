@@ -322,7 +322,7 @@ Module.preRun = Module.preRun || [ ];
     let gameZipPrompt = false;
 
     function updateDownloadProgress() {
-        window.folioProgress(dataDownloaded + gameZipDownloaded, dataSize + (gameZipSize || 56393063));
+        window.folioProgress(dataDownloaded + gameZipDownloaded, dataSize + (gameZipSize || 56392918));
         if (dataSize == 0) {
             return;
         }
